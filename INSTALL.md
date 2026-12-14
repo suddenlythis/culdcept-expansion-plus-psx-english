@@ -1,12 +1,13 @@
 # Installing the Culdcept Expansion Plus English translation (v1.0)
 
 The download contains only the changes to the game's disc image, not the game. You need your own
-disc image of Culdcept Expansion Plus (Japan).
+disc image of Culdcept Expansion Plus (Japan), the Redump version.
 
 ## What you need
 
-- **Culdcept Expansion Plus (Japan)** (product code SLPM-86658): one `.cue` and one `.bin` file (a
-  single data track).
+- The Redump version of **Culdcept Expansion Plus (Japan)** (product code SLPM-86658,
+  [redump.org/disc/44738](http://redump.org/disc/44738/)): one `.cue` and one `.bin` file (a single
+  data track), as Redump catalogues it.
 - The file that gets patched must be exactly:
 
   | File | Size | SHA-1 |

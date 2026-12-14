@@ -2,7 +2,7 @@
 
 An unofficial fan translation patch for **Culdcept Expansion Plus** (カルドセプト エキスパンション・プラス).
 It contains only the changes to the game's disc image, not the game: you need your own disc image
-of **Culdcept Expansion Plus (Japan)** (SLPM-86658).
+of **Culdcept Expansion Plus (Japan)** (SLPM-86658), the Redump version.
 
 Culdcept is a card game played on a board. You are a Cepter, one of the card wielders fighting over
 the scattered pages of Culdcept, the book of creation and destruction. Roll the dice, move around
@@ -167,8 +167,8 @@ If you find a problem, please open an issue and say where in the game it happene
 
 - The patch changes one file, the disc image's `.bin` (a single data track). The patched image is
   408,497,712 bytes.
-- The patch is made against the image with the checksum in [INSTALL.md](INSTALL.md) and will not
-  apply to any other file.
+- The patch is made against the Redump image ([redump.org/disc/44738](http://redump.org/disc/44738/),
+  SHA-1 `b174d5cbc6b55ec0718ae0aa490855ea2d4997fe`) and will not apply to any other file.
 - A save state made on the Japanese game keeps the old program and text in memory, so boot the game
   fresh after patching. Saves on a memory card work.
 
