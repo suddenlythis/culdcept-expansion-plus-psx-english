@@ -10,7 +10,7 @@ the board, summon creatures from your Book of 50 cards to claim land, collect to
 rivals, and invade their land in card battles. The first Cepter to reach the target amount of Magic
 Power and get back to the castle wins.
 
-This release also adds new quality of life options. They are all off by default, and each one can be
+**This release also adds new quality of life options.** They are all off by default, and each one can be
 turned on or off on its own in Settings. They can speed up matches against the computer, speed up
 the text, lower the target for a match, and let you give up a match against the computer. In
 Settings, each new option has a \* to the left of its name, except for the faster text, which is the
