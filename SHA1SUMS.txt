@@ -1,0 +1,12 @@
+Culdcept Expansion Plus (PlayStation) - English translation v1.0 - SHA-1 checksums
+
+The release download
+2b62629551dad4a1f23569b4b25661b5a820952d  CuldceptExpansionPlus-EN-v1.0.zip
+
+Files inside the zip
+fd276d0a0e3c10cf13d47eca669f59b74b58738f  CuldceptExpansionPlus-EN-v1.0.xdelta
+39756603ccb85aa1de6adb1b9f993da5dfd6069d  Culdcept Expansion Plus (English).cue
+
+Your disc image
+b174d5cbc6b55ec0718ae0aa490855ea2d4997fe  before patching: Culdcept - Expansion Plus (Japan).bin  (408,497,712 bytes)
+e016dde1610bdc9573d8ddfd64698bbffd14bbd3  after patching with CuldceptExpansionPlus-EN-v1.0.xdelta  (408,497,712 bytes)
