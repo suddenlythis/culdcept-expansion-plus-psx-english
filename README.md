@@ -151,6 +151,8 @@ and \*Give Up change straight away, and \*Targets from the next match.
   the computer player with the most Total Magic wins. In Story mode you are back on the map and can
   enter the match again.
 
+  **These new options have also been added to the game's in-game manual.**
+
 ## Known issues
 
 - A player saved with the Japanese game has a kana name, which the English version cannot show. Make
